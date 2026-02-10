@@ -1,7 +1,7 @@
 import {
     PoseLandmarker,
     FilesetResolver
-} from "/mediapipe/tasks-vision/tasks-vision@latest.js";
+} from "../mediapipe/tasks-vision/tasks-vision@latest.js";
 
 import { state, CONSTANTS } from './state.js';
 import { showToast, hideToast, showDynamicIsland, hideDynamicIsland, updateToastRotation, updateDynamicIslandRotation, updateAllDialogsRotation } from './ui.js';
